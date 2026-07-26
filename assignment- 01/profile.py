@@ -1,0 +1,10 @@
+# this assignment represent a student exam card #
+print("WELCOME TO PYTHON")
+print("********************")
+print("STUDENT PROFILE")
+print("********************")
+print("Name:Davou Lucky Hosea")
+print("School:Plateau State University Bokkos")
+print("Department:Computer Science")
+print("Favourite Food:Chips and Egg")
+print("Favourite Programming Language:Python")
